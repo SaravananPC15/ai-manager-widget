@@ -1,0 +1,1 @@
+start "" "C:\path\to\your\project\venv\Scripts\pythonw.exe" "C:\path\to\your\project\ai_widget.pyw"
